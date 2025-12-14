@@ -1,0 +1,9 @@
+{
+    "Hybrid_Prophet_RNN": {
+        "rmse": 1735.37345867619,
+        "mae": 1235.0324880188014,
+        "n_train_sequences": 2056,
+        "n_test_sequences": 514,
+        "seq_len": 30
+    }
+}

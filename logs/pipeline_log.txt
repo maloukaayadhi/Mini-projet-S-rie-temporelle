@@ -1,0 +1,54 @@
+
+=====================================
+🚀 LANCEMENT DU PIPELINE -  1764509022 
+=====================================
+
+➡️  Étape : Préparation des données...
+❌ Script introuvable : R/préparation des données.R 
+
+➡️  Étape : Analyse exploratoire...
+❌ Script introuvable : R/analyse exploratoire.R 
+
+➡️  Étape : Modélisation classique...
+❌ Script introuvable : R/modélisation classique.R 
+[1] "Hello world"
+Test cat
+Répertoire courant : F:/Cours_terminal/Série temporelle/Mini projet 
+
+=====================================
+🚀 LANCEMENT DU PIPELINE -  1764509321 
+=====================================
+
+➡️  Étape : Préparation des données...
+❌ Script introuvable : R/Préparation des données.R 
+
+➡️  Étape : Analyse exploratoire...
+❌ Script introuvable : R/Analyse exploratoire.R 
+
+➡️  Étape : Modélisation classique...
+❌ Script introuvable : R/Modélisation classique.R 
+
+=====================================
+🚀 LANCEMENT DU PIPELINE -  1764509601 
+=====================================
+
+➡️  Étape : Préparation des données...
+Error in install.packages : Updating loaded packages
+Error in install.packages : Updating loaded packages
+Valeurs manquantes - Bitcoins :
+            Date     BTC.USD.Open     BTC.USD.High      BTC.USD.Low    BTC.USD.Close   BTC.USD.Volume BTC.USD.Adjusted 
+               0                0                0                0                0                0                0 
+✅ Étape réussie : Préparation des données (1.28 sec)
+
+➡️  Étape : Analyse exploratoire...
+✅ Étape réussie : Analyse exploratoire (0.89 sec)
+
+➡️  Étape : Modélisation classique...
+
+	Ljung-Box test
+
+data:  Residuals from ARIMA(1,1,0) with drift
+Q* = 637.42, df = 519, p-value = 0.0002818
+
+Model df: 1.   Total lags used: 520
+

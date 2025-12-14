@@ -1,0 +1,23 @@
+{
+  "ARIMA": {
+    "mae": 9390.1835,
+    "rmse": 10907.7947,
+    "mape": 9.417
+  },
+  "SARIMA": {
+    "mae": 9390.1835,
+    "rmse": 10907.7947,
+    "mape": 9.417
+  },
+  "VAR": {
+    "lag": 15,
+    "mae": 103395.3926,
+    "rmse": 104115.2854,
+    "mape": 99.9699,
+    "serial_ok": false,
+    "arch_ok": false
+  },
+  "GARCH": {
+    "resid_ok": false
+  }
+}
