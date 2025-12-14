@@ -22,3 +22,4 @@ models/
 
 # OS
 .DS_Store
+.env
